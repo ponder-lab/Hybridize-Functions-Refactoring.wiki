@@ -1,3 +1,3 @@
-- https://github.com/fabioz/Pydev/blob/9c31424e7daa8af8134f56c7452ba0e722fbb3c7/plugins/org.python.pydev.parser/src/org/python/pydev/parser/visitors/NodeUtils.java#L1468
-- https://github.com/fabioz/Pydev/search?q=inference
-- https://github.com/ponder-lab/Migrate-Skeletal-Implementation-to-Interface-Refactoring/blob/2b15e856a8180b90f7e9849233982b7f5a464417/edu.cuny.citytech.defaultrefactoring.ui/src/edu/cuny/citytech/defaultrefactoring/ui/handlers/MigrateSkeletalImplementationToInterfaceHandler.java#L92
+- [`org.python.pydev.parser.visitors.NodeUtils.getTypeForParameterFromStaticTyping(String, SimpleNode)`](https://github.com/fabioz/Pydev/blob/9c31424e7daa8af8134f56c7452ba0e722fbb3c7/plugins/org.python.pydev.parser/src/org/python/pydev/parser/visitors/NodeUtils.java#L1468)
+- [Type inferencing in Pydev (search)](https://github.com/fabioz/Pydev/search?q=inference)
+- [`edu.cuny.citytech.defaultrefactoring.ui.handlers.MigrateSkeletalImplementationToInterfaceHandler.extractMethodsFromClass(IType, Optional<IProgressMonitor>)`](https://github.com/ponder-lab/Migrate-Skeletal-Implementation-to-Interface-Refactoring/blob/2b15e856a8180b90f7e9849233982b7f5a464417/edu.cuny.citytech.defaultrefactoring.ui/src/edu/cuny/citytech/defaultrefactoring/ui/handlers/MigrateSkeletalImplementationToInterfaceHandler.java#L92)
