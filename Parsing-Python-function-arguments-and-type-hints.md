@@ -1,3 +1,5 @@
+Removed from https://github.com/ponder-lab/Hybridize-Functions-Refactoring/commit/7704cdb19331ed0634382b4e346c210543ad899c.
+
 ```python
 private static Set<FunctionDef> process(PythonNode pythonNode) throws ExecutionException {
     ParsedItem entry = pythonNode.entry;
