@@ -21,7 +21,7 @@ Generator | Main Alias | Description | Returns Tensor?
 [`tf.RaggedTensor.from_row_limits`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/RaggedTensor#from_row_limits) | | Creates a `RaggedTensor` with rows partitioned by `row_limits`. | TRUE
 [`tf.RaggedTensor.from_row_splits`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/RaggedTensor#from_row_splits) | | Creates a `RaggedTensor` with rows partitioned by `row_splits`. | TRUE
 [`tf.RaggedTensor.from_row_starts`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/RaggedTensor#from_row_starts) | | Creates a `RaggedTensor` with rows partitioned by `row_starts`. | TRUE
-[`tf.RaggedTensor.from_value_rowids`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/RaggedTensor#from_value_rowids) | | Creates a `RaggedTensor` with rows partitioned by `value_rowids`.
+[`tf.RaggedTensor.from_value_rowids`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/RaggedTensor#from_value_rowids) | | Creates a `RaggedTensor` with rows partitioned by `value_rowids`. | TRUE
 [`tf.random.gamma`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/gamma) | | Draws `shape` samples from each of the given Gamma distribution(s). | TRUE
 [`tf.random.normal`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/normal) | | Outputs random values from a normal distribution. | TRUE
 [`tf.random.poisson`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/poisson) | | Draws `shape` samples from each of the given Poisson distribution(s). | TRUE
