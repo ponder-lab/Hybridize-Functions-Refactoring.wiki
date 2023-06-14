@@ -7,3 +7,5 @@ Generator | Description
 [tf.sparse.SparseTensor](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/sparse/SparseTensor) | Represents a sparse tensor.
 [tf.SparseTensor](https://github.com/tensorflow/tensorflow/blob/v2.9.3/tensorflow/python/framework/sparse_tensor.py#L42)
 [tensorflow.python.framework.sparse_tensor.SparseTensor](https://github.com/tensorflow/tensorflow/blob/v2.9.3/tensorflow/python/framework/sparse_tensor.py#L42-L282)
+[tf.ones](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/ones) | Creates a tensor with all elements set to one (1).
+
