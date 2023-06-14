@@ -12,7 +12,7 @@ Generator | Main Alias | Description | Returns Tensor?
 [`tf.constant`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/constant) | | Creates a constant tensor from a tensor-like object. | TRUE
 [`tf.convert_to_tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/convert_to_tensor) | | Converts the given value to a `Tensor`. | TRUE
 [`tf.keras.Input`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/keras/Input) | `tf.keras.layers.Input` | A Keras tensor is a symbolic tensor-like object, which we augment with certain attributes that allow us to build a Keras model just by knowing the inputs and outputs of the model. | FALSE
-[`tf.ragged.constant](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/ragged/constant) | | Constructs a constant `RaggedTensor` from a nested Python list. | TRUE
+[`tf.ragged.constant`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/ragged/constant) | | Constructs a constant `RaggedTensor` from a nested Python list. | TRUE
 [`tf.ragged.range`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/ragged/range) | | Returns a `RaggedTensor` containing the specified sequences of numbers. | TRUE
 [`tf.RaggedTensor.from_nested_row_lengths`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/RaggedTensor#from_nested_row_lengths) | | Creates a `RaggedTensor` from a nested list of `row_lengths` tensors. | TRUE
 [`tf.RaggedTensor.from_nested_row_splits`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/RaggedTensor#from_nested_row_splits) | | Creates a `RaggedTensor` from a nested list of `row_splits` tensors. | TRUE
