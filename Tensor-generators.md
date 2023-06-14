@@ -9,3 +9,4 @@ Generator | Main Alias | Description | Returns Tensor?
 [`tf.eye`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/eye) | `tf.linalg.eye` | Construct an identity matrix, or a batch of matrices. | TRUE
 [`tf.Variable`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Variable) | | A variable maintains shared, persistent state manipulated by a program. | FALSE
 [`tf.constant`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/constant) | | Creates a constant tensor from a tensor-like object. | TRUE
+[`tf.convert_to_tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/convert_to_tensor) | | Converts the given value to a `Tensor`. | TRUE
