@@ -1,5 +1,3 @@
-## TF2 APIs That Create New Tensors
-
 Generator | Main Alias | Description
 -- | -- | --
 [tf.Tensor](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) | | A [tf.Tensor](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) represents a multidimensional array of elements.
