@@ -11,3 +11,4 @@ Generator | Main Alias | Description | Returns Tensor?
 [`tf.Variable`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Variable) | | A variable maintains shared, persistent state manipulated by a program. | FALSE
 [`tf.constant`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/constant) | | Creates a constant tensor from a tensor-like object. | TRUE
 [`tf.convert_to_tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/convert_to_tensor) | | Converts the given value to a `Tensor`. | TRUE
+[`tf.keras.Input`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/keras/Input) | `tf.keras.layers.Input` | A Keras tensor is a symbolic tensor-like object, which we augment with certain attributes that allow us to build a Keras model just by knowing the inputs and outputs of the model. | FALSE
