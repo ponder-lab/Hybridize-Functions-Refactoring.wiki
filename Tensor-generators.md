@@ -3,3 +3,4 @@ TF2 APIs that create new tensors.
 Generator | Description
 -- | --
 [tf.Tensor](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) | A [tf.Tensor](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) represents a multidimensional array of elements.
+[tensorflow.python.framework.ops.Tensor](https://github.com/tensorflow/tensorflow/blob/v2.9.3/tensorflow/python/framework/ops.py#L292-L1044) |
