@@ -1,6 +1,6 @@
 Generator | Main Alias | Description | Returns Tensor?
 -- | -- | -- | --
-[`tf.Tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) | | A [`tf.Tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) represents a multidimensional array of elements. | TRUE
+[`tf.Tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) | `tf.experimental.numpy.ndarray` | A [`tf.Tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) represents a multidimensional array of elements. | TRUE
 [`tf.sparse.SparseTensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/sparse/SparseTensor) | `tf.SparseTensor` | Represents a sparse tensor. | TRUE
 [`tf.ones`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/ones) | | Creates a tensor with all elements set to one (1). | TRUE
 [`tf.fill`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/fill) | | Creates a tensor filled with a scalar value. | TRUE
