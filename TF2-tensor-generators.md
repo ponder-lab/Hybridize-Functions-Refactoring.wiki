@@ -25,6 +25,7 @@ Generator | Main Alias | Description | Returns Tensor?
 [`tf.random.gamma`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/gamma) | | Draws `shape` samples from each of the given Gamma distribution(s). | TRUE
 [`tf.random.normal`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/normal) | | Outputs random values from a normal distribution. | TRUE
 [`tf.random.poisson`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/poisson) | | Draws `shape` samples from each of the given Poisson distribution(s). | TRUE
+[`tf.random.uniform`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/uniform) | | Outputs random values from a uniform distribution. | TRUE
 [`tf.random.truncated_normal`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/random/truncated_normal) | | Outputs random values from a truncated normal distribution. | TRUE
 [`tf.range`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/range) | | Creates a sequence of numbers. | TRUE
 [`tf.sparse.eye`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/sparse/eye) | | Creates a two-dimensional sparse tensor with ones along the diagonal. | TRUE
