@@ -1,1 +1,1 @@
-WALA doesn't come with Ariadne (ML). Instead, we use the JARs from the WALA IDE plug-in.
+WALA doesn't come with Ariadne (ML). Instead, we use the JARs from the WALA IDE plug-in. They are located in the `lib/` directory.
