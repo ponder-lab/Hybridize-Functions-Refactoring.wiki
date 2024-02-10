@@ -1,0 +1,1 @@
+WALA doesn't come with Ariadne (ML). Instead, we use the JARs from the WALA IDE plug-in.
