@@ -1,3 +1,7 @@
+## Generators
+
+The following APIs generate new tensors.
+
 Generator | Main alias of | Level | Description | Returns Tensor?
 --- | -- | -- | -- | --
 [`tf.Tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) |  | 1 | A [`tf.Tensor`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) represents a multidimensional array of elements. | TRUE
@@ -33,3 +37,11 @@ Generator | Main alias of | Level | Description | Returns Tensor?
 [`tf.sparse.eye`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/sparse/eye) |  | 2 | Creates a two-dimensional sparse tensor with ones along the diagonal. | TRUE
 [`tf.experimental.numpy.ndarray`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) | `tf.Tensor` | 3 | A [`tf.experimental.numpy.ndarray`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/Tensor) represents a multidimensional array of elements. | TRUE
 [`tf.keras.layers.Input`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/keras/Input) | `tf.keras.Input` | 3 | A Keras tensor is a symbolic tensor-like object, which we augment with certain attributes that allow us to build a Keras model just by knowing the inputs and outputs of the model. | FALSE
+
+## Non-scalar Generators
+
+The following APIs generate new tensors consisting of other new tensors.
+
+Generator | Main alias of | Level | Description | Returns Tensor?
+--- | -- | -- | -- | --
+[`tf.range`](https://www.tensorflow.org/versions/r2.9/api_docs/python/tf/range) |  | 1 | Creates a sequence of numbers. | TRUE
