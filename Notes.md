@@ -1,4 +1,4 @@
 - What is ML on? Jython3 in wala/ML? How'd that get there?
-- com.ibm.wala.cast.python.ir.PythonCAstToIRTranslator.signleFileAnalysis
+- `com.ibm.wala.cast.python.ir.PythonCAstToIRTranslator.signleFileAnalysis`
 - https://docs.python.org/3/library/functions.html#isinstance
 - Why doesn't Jython3 work on ML tests? Do we have these tests in Hybridize?
