@@ -1,4 +1,4 @@
-## System Propertis
+## System Properties
 
  Key | Type | Description
  --- | ---- | -----------
