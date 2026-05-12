@@ -1,9 +1,7 @@
-WALA doesn't come with Ariadne (ML). Instead, we use the JARs from the WALA IDE plug-in. They are located in the `lib/` directory of WALA IDE.
+## Why WALA Comes From a `ponder-lab/WALA` Branch
 
-The problem is that both WALA IDE and Ariadne use WALA. If we have both dependencies provide their own WALA, we get conflicts (multiple dependency versions). If we try to use the WALA from Ariadne in WALA IDE, it can't find it. But, Ariadne, for some reason, *can* find the WALA dependency when it is provided by WALA IDE.
-
-The problem might be related to WALA IDE not being independent of WALA, while Ariadne *is* independent of WALA. There has been discussion about moving WALA IDE to its own project.
+See [Why WALA Comes From the `ponder-lab/WALA` p2 Update Site](https://github.com/ponder-lab/Hybridize-Functions-Refactoring/blob/main/CONTRIBUTING.md#why-wala-comes-from-the-ponder-labwala-p2-update-site) in `CONTRIBUTING.md` for the rationale, the `com.ibm.wala.ide.*` usage scope, and why switching to Maven Central is not a drop-in escape.
 
 ## Cutting a New Release
 
-If you want to create a new release of WALA, please follow [these directions](https://github.com/ponder-lab/WALA/wiki/Cut-a-new-release).
+See [Cut a New Release](https://github.com/ponder-lab/WALA/wiki/Cut-a-new-release) on the `ponder-lab/WALA` wiki for the release procedure.
