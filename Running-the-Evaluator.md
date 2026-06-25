@@ -14,10 +14,10 @@ The headless evaluator is the Eclipse application `edu.cuny.hunter.hybridize.eva
 The simplest way is the wrapper script `edu.cuny.hunter.hybridize.eval/run-headless-evaluator.sh`:
 
 ```sh
-ECLIPSE=/path/to/hybridize-evaluator WORKSPACE=/path/to/workspace ./run-headless-evaluator.sh
+ECLIPSE=/path/to/hybridize-evaluator WORKSPACE=/path/to/workspace PERFORM_ANALYSIS=true ./run-headless-evaluator.sh
 ```
 
-The script sets opinionated defaults for a typical run (analysis on, type hints / speculative / test entrypoints on) and forwards the knobs below; override any via the environment. Or invoke the launcher directly:
+The script forwards only the knobs you set in the environment — it does not restate the tool's defaults — so set at least `PERFORM_ANALYSIS=true` for a useful run. Or invoke the launcher directly:
 
 ```sh
 hybridize-evaluator -data <workspace> -consoleLog -nosplash --launcher.suppressErrors \
@@ -37,13 +37,19 @@ Real subjects need a large heap; the script and the IDE launch use `-Xmx30480m`.
 
 `performChange` controls whether the transformation is applied to the source. Leave it `false` for analysis-only runs, which leave the subjects untouched; set it `true` only when you intend to actually rewrite the subjects' source. Failures are reported on the console (`-consoleLog`), in the workspace `.log`, and via a non-zero exit code; the launcher's GUI error dialogs are suppressed (`--launcher.suppressErrors`).
 
+### Selecting Projects
+
+By default the evaluator runs over every open Python project in the workspace. To evaluate only a subset, set `edu.cuny.hunter.hybridize.eval.projects` (or `PROJECTS` in the run script) to a comma-separated list of project names; unset evaluates all.
+
+The evaluator refreshes the workspace on startup, so it reflects the subjects' current on-disk state — for example, after a `git checkout` of the branch under evaluation — rather than a stale cached resource tree.
+
 ### Output
 
 The result CSVs are written to the working directory: `results.csv` (per-project summary), `functions.csv` (per-function detail, including the inferred and supplied input-signature columns), `transformations.csv`, `candidate_functions.csv`, `optimizable.csv` / `nonoptimizable.csv`, `failed_preconditions.csv`, `statuses.csv`, `decorators.csv`, `blocked_parameters.csv`, and `calls.csv` (when `outputCalls` is on).
 
 ## System Properties
 
-All boolean properties default to `false`; the run script sets the ones a normal run wants.
+Booleans default to `false` and `projects` to all open projects; the run script forwards only the ones you set in the environment, not the defaults.
 
  Key | Type | Description
  --- | ---- | -----------
@@ -57,6 +63,7 @@ All boolean properties default to `false`; the run script sets the ones a normal
 `edu.cuny.hunter.hybridize.eval.useSpeculativeAnalysis` | boolean | Whether to utilize *speculative* analysis, i.e., keyword-based name resolution.
 `edu.cuny.hunter.hybridize.eval.inferInputSignatures` | boolean | Whether to emit an inferred `input_signature=...` keyword into the generated `@tf.function` decorator during the refactoring.
 `edu.cuny.hunter.hybridize.eval.outputCalls` | boolean | Whether to output all function calls during the evaluation.
+`edu.cuny.hunter.hybridize.eval.projects` | string | Comma-separated project names to evaluate; unset or blank evaluates all open Python projects.
 
 ## Project Properties (`eval.properties`)
 
