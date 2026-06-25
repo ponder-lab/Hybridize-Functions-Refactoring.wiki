@@ -1,4 +1,49 @@
+The evaluator runs the Hybridize Functions analysis (and, optionally, the transformation) over a whole workspace of subjects and emits result CSVs. It can run inside the IDE (the `Evaluate Hybridize Functions` launch) or headlessly from the command line.
+
+## Running Headlessly
+
+The headless evaluator is the Eclipse application `edu.cuny.hunter.hybridize.eval.evaluate`. It enumerates the open Python projects in a workspace and writes the same result CSVs as the in-IDE evaluator, without the workbench.
+
+### Prerequisites
+
+- The headless evaluator: either the self-contained product (`edu.cuny.hunter.hybridize.eval.product`, materialized to a `hybridize-evaluator` launcher), or an Eclipse install containing the eval bundle and its runtime (the ponder-lab PyDev fork, WALA, Ariadne).
+- A workspace already populated with the subjects as PyDev projects (imported once via the UI). Use the real workspace; do not hand-edit `.metadata` to subset projects, which corrupts the resource tree.
+
+### Running it
+
+The simplest way is the wrapper script `edu.cuny.hunter.hybridize.eval/run-headless-evaluator.sh`:
+
+```sh
+ECLIPSE=/path/to/hybridize-evaluator WORKSPACE=/path/to/workspace ./run-headless-evaluator.sh
+```
+
+The script sets opinionated defaults for a typical run (analysis on, type hints / speculative / test entrypoints on) and forwards the knobs below; override any via the environment. Or invoke the launcher directly:
+
+```sh
+hybridize-evaluator -data <workspace> -consoleLog -nosplash --launcher.suppressErrors \
+  -vmargs -Xms1024m -Xmx30480m \
+  -Dedu.cuny.hunter.hybridize.eval.performAnalysis=true \
+  -Dedu.cuny.hunter.hybridize.eval.performChange=false \
+  -Dedu.cuny.hunter.hybridize.eval.inferInputSignatures=false
+```
+
+The configuration flags are JVM **system properties**, so they must follow `-vmargs` (the IDE launch keeps them in its VM arguments). Passing them as plain program arguments has no effect; [issue 664](https://github.com/ponder-lab/Hybridize-Functions-Refactoring/issues/664) proposes accepting them as CLI arguments instead.
+
+### Memory
+
+Real subjects need a large heap; the script and the IDE launch use `-Xmx30480m`. Omitting it can exhaust memory on large subjects.
+
+### Applying vs. Analyzing
+
+`performChange` controls whether the transformation is applied to the source. Leave it `false` for analysis-only runs, which leave the subjects untouched; set it `true` only when you intend to actually rewrite the subjects' source. Failures are reported on the console (`-consoleLog`), in the workspace `.log`, and via a non-zero exit code; the launcher's GUI error dialogs are suppressed (`--launcher.suppressErrors`).
+
+### Output
+
+The result CSVs are written to the working directory: `results.csv` (per-project summary), `functions.csv` (per-function detail, including the inferred and supplied input-signature columns), `transformations.csv`, `candidate_functions.csv`, `optimizable.csv` / `nonoptimizable.csv`, `failed_preconditions.csv`, `statuses.csv`, `decorators.csv`, `blocked_parameters.csv`, and `calls.csv` (when `outputCalls` is on).
+
 ## System Properties
+
+All boolean properties default to `false`; the run script sets the ones a normal run wants.
 
  Key | Type | Description
  --- | ---- | -----------
