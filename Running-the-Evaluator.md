@@ -17,7 +17,7 @@ The simplest way is the wrapper script `edu.cuny.hunter.hybridize.eval/run-headl
 ECLIPSE=/path/to/hybridize-evaluator WORKSPACE=/path/to/workspace PERFORM_ANALYSIS=true ./run-headless-evaluator.sh
 ```
 
-The script forwards only the knobs you set in the environment — it does not restate the tool's defaults — so set at least `PERFORM_ANALYSIS=true` for a useful run. Or invoke the launcher directly:
+The script forwards only the knobs you set in the environment (it does not restate the tool's defaults), so set at least `PERFORM_ANALYSIS=true` for a useful run. Or invoke the launcher directly:
 
 ```sh
 hybridize-evaluator -data <workspace> -consoleLog -nosplash --launcher.suppressErrors \
@@ -41,7 +41,7 @@ Real subjects need a large heap; the script and the IDE launch use `-Xmx30480m`.
 
 By default the evaluator runs over every open Python project in the workspace. To evaluate only a subset, set `edu.cuny.hunter.hybridize.eval.projects` (or `PROJECTS` in the run script) to a comma-separated list of project names; unset evaluates all.
 
-The evaluator refreshes the workspace on startup, so it reflects the subjects' current on-disk state — for example, after a `git checkout` of the branch under evaluation — rather than a stale cached resource tree.
+The evaluator refreshes the workspace on startup, so it reflects the subjects' current on-disk state (for example, after a `git checkout` of the branch under evaluation) rather than a stale cached resource tree.
 
 ### Output
 
