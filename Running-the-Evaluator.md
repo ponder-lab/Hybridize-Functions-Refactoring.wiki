@@ -17,17 +17,15 @@ The simplest way is the wrapper script `edu.cuny.hunter.hybridize.eval/run-headl
 ECLIPSE=/path/to/hybridize-evaluator WORKSPACE=/path/to/workspace PERFORM_ANALYSIS=true ./run-headless-evaluator.sh
 ```
 
-The script forwards only the knobs you set in the environment (it does not restate the tool's defaults), so set at least `PERFORM_ANALYSIS=true` for a useful run. Or invoke the launcher directly:
+The script forwards only the knobs you set in the environment (it does not restate the tool's defaults), so set at least `PERFORM_ANALYSIS=true` for a useful run. Or invoke the launcher directly, passing configuration as `--kebab-case` program arguments (which avoids the `-vmargs` gotcha):
 
 ```sh
 hybridize-evaluator -data <workspace> -consoleLog -nosplash --launcher.suppressErrors \
-  -vmargs -Xms1024m -Xmx30480m \
-  -Dedu.cuny.hunter.hybridize.eval.performAnalysis=true \
-  -Dedu.cuny.hunter.hybridize.eval.performChange=false \
-  -Dedu.cuny.hunter.hybridize.eval.inferInputSignatures=false
+  --perform-analysis --perform-change=false --infer-input-signatures=false \
+  -vmargs -Xms1024m -Xmx30480m
 ```
 
-The configuration flags are JVM **system properties**, so they must follow `-vmargs` (the IDE launch keeps them in its VM arguments). Passing them as plain program arguments has no effect; [issue 664](https://github.com/ponder-lab/Hybridize-Functions-Refactoring/issues/664) proposes accepting them as CLI arguments instead.
+A bare flag (e.g. `--perform-analysis`) means `true`, `--name=value` sets an explicit value, and `--projects=A,B` restricts the subjects. An unrecognized option fails fast with exit code 3 and a list of the valid names. The equivalent `edu.cuny.hunter.hybridize.eval.*` system properties still work (passed after `-vmargs` as `-D...`), and remain how the IDE launch carries them; a name given as both a flag and a property takes the flag. The per-project `targetedCfaDepth` is not a flag, it is read from `eval.properties`.
 
 ### Memory
 
