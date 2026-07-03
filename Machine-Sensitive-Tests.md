@@ -9,7 +9,7 @@ The affected tests:
 
 ## What You Will See
 
-Each test is `Assume`-gated on the binding. On a machine where the plain import does not bind, the six report as **skipped** with the message "`import B` did not bind in this environment (wala/ML#687)", and the local skip count rises by six. On CI, where the binding works, they run and enforce their full assertions.
+Each test is gated on the binding via a shared `gateOnImportBinding` helper. On a machine where the plain import does not bind, the six report as **skipped** with a wala/ML#687 message, and the local skip count rises by six. On CI (detected via the `CI` environment variable), the gate *asserts* instead: a binding regression there fails the build rather than silently skipping, and the tests enforce their full assertions.
 
 ## What To Do
 
