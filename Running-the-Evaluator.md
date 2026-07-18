@@ -43,7 +43,7 @@ The evaluator refreshes the workspace on startup, so it reflects the subjects' c
 
 ### Output
 
-The result CSVs are written to the working directory: `results.csv` (per-project summary), `functions.csv` (per-function detail, including the inferred and supplied input-signature columns), `transformations.csv`, `candidate_functions.csv`, `optimizable.csv` / `nonoptimizable.csv`, `failed_preconditions.csv`, `statuses.csv`, `decorators.csv`, `blocked_parameters.csv`, and `calls.csv` (when `outputCalls` is on).
+The result CSVs are written to the working directory: `results.csv` (per-project summary), `functions.csv` (per-function detail, including the inferred and supplied input-signature columns), `transformations.csv`, `candidate_functions.csv`, `optimizable.csv` / `nonoptimizable.csv`, `failed_preconditions.csv`, `statuses.csv`, `decorators.csv`, `blocked_parameters.csv`, `input_signatures.csv` (inferred and developer-supplied signatures at per-`TensorSpec` granularity), `parameters.csv` (one row per parameter, with its inferred tensor type(s) rendered), `parameter_dimensions.csv` (the normalized per-dimension tensor-type lattice underlying `parameters.csv`), and `calls.csv` (when `outputCalls` is on).
 
 ## System Properties
 
